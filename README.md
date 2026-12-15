@@ -1,7 +1,7 @@
-<h1 align="center">Hi, I'm <your name> 👋</h1>
+<h1 align="center">Hi, I'm Deyse 👋</h1>
 
 <p align="center">
-  <b>Software Engineering student @ UFC</b> · Front-end / Fullstack developer
+  <b>Software Engineering student @ UFC</b> · Fullstack developer
 </p>
 
 <p align="center">
@@ -24,7 +24,6 @@
 
 - **StudyLLab** (UFC Russas) — front-end of a learning platform for the extension project
 - **LLGirls** — initiative for girls in tech leadership inside the Lab
-- Studying TypeScript and my first Linux setup
 
 ### 📫 Reach me
 
